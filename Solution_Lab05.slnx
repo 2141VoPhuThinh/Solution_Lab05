@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab05.BUS/Lab05.BUS.csproj" Id="89c43539-b7b2-4232-9125-95740421c49d" />
+  <Project Path="Lab05.DAL/Lab05.DAL.csproj" Id="5ae19334-b061-4484-a673-e497a43a27ab" />
+  <Project Path="Lab05.GUI/Lab05.GUI.csproj" Id="ba9ca245-cdc8-4eac-bb5b-97de1c630a45" />
+</Solution>
